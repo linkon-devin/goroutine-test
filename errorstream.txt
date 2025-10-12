@@ -1,0 +1,2 @@
+word hello is odd
+word boltede is odd
